@@ -5,5 +5,5 @@ import vue from '@vitejs/plugin-vue'
 export default defineConfig({
   plugins: [vue()],
   // 專案頁面必填：repo 名稱
-  base: '/viteVueExample1/',
+  base: '/vitevueexample1/',
 })
